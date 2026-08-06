@@ -1,16 +1,57 @@
-## Hi there 👋
 
-<!--
-**Melody931/Melody931** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Javier López Chevalier 👋
 
-Here are some ideas to get you started:
+Software Developer from the Dominican Republic 🇩🇴
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building software with clean architecture, solving problems and constantly learning new technologies.
+
+Currently I'm developing **Herta**, a modular personal assistant written in Python and designed to combine rule-based logic with AI.
+
+---
+
+## 💻 Tech Stack
+
+- Python
+- Flutter
+- C++
+- HTML
+- CSS
+- Lua
+- SQL
+- Git
+- GitHub
+
+---
+
+## 🚀 Featured Project
+
+### Herta
+
+A modular personal assistant built in Python.
+
+Current goals include:
+
+- Automatic application detection
+- Natural language understanding
+- File management
+- AI integration
+- Scalable architecture
+
+---
+
+## 🌱 Currently Learning
+
+- Software Architecture
+- Git & GitHub
+- Design Patterns
+- AI Integration
+
+---
+
+## 📫 Contact
+
+📧 javierchevalier241@gmail.com
+
+💼 LinkedIn
+
+https://linkedin.com/in/javier-chevalier-5188a4402
