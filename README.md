@@ -1,57 +1,95 @@
+# Hi there, I'm Javier López Chevalier 👋
 
-# Hi, I'm Javier López Chevalier 👋
+### Software Developer | Python • Flutter • Web Development
 
-Software Developer from the Dominican Republic 🇩🇴
+I'm a software developer from the Dominican Republic passionate about building clean, scalable and useful software.
 
-I enjoy building software with clean architecture, solving problems and constantly learning new technologies.
+I enjoy solving problems, learning new technologies and designing applications with a strong focus on architecture and maintainability.
 
-Currently I'm developing **Herta**, a modular personal assistant written in Python and designed to combine rule-based logic with AI.
+Currently, I'm building **Herta**, a modular personal assistant written in Python that combines rule-based logic with future AI integration.
 
 ---
 
-## 💻 Tech Stack
+## 🚀 Current Focus
+
+- Building **Herta**, my personal assistant project.
+- Improving my software architecture skills.
+- Expanding my knowledge of Git & GitHub.
+- Learning how to build production-ready applications.
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
 
 - Python
-- Flutter
 - C++
 - HTML
 - CSS
 - Lua
 - SQL
+
+**Frameworks & Tools**
+
+- Flutter
 - Git
 - GitHub
+- Visual Studio Code
+
+**Currently Exploring**
+
+- Software Architecture
+- Design Patterns
+- Artificial Intelligence Integration
+- Prompt Engineering
 
 ---
 
-## 🚀 Featured Project
+## 📌 Featured Project
 
 ### Herta
 
-A modular personal assistant built in Python.
+Herta is a modular personal assistant developed in Python.
+
+The project is designed around clean architecture and scalability rather than quick development.
 
 Current goals include:
 
 - Automatic application detection
 - Natural language understanding
-- File management
-- AI integration
-- Scalable architecture
+- File and folder management
+- Hybrid AI integration
+- Modular architecture
 
 ---
 
-## 🌱 Currently Learning
+## 📈 What I Value
 
-- Software Architecture
-- Git & GitHub
-- Design Patterns
-- AI Integration
+I believe good software is more than just working code.
+
+I enjoy writing maintainable, modular and well-structured applications that can continue to grow over time.
+
+---
+
+## 🌍 Languages
+
+- 🇩🇴 Spanish — Native
+- 🇺🇸 English — Intermediate (Conversation)
+- 🇺🇸 English — Advanced (Technical Documentation)
 
 ---
 
 ## 📫 Contact
 
-📧 javierchevalier241@gmail.com
+📧 **Email**
 
-💼 LinkedIn
+**javierchevalier241@gmail.com**
+
+💼 **LinkedIn**
 
 https://linkedin.com/in/javier-chevalier-5188a4402
+
+---
+
+> *"Every great application starts with a simple idea and the determination to keep improving it."*
