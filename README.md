@@ -6,13 +6,13 @@ I'm a software developer from the Dominican Republic passionate about building c
 
 I enjoy solving problems, learning new technologies and designing applications with a strong focus on architecture and maintainability.
 
-Currently, I'm building **Herta**, a modular personal assistant written in Python that combines rule-based logic with future AI integration.
+Currently, I'm building , a modular personal assistant written in Python that combines rule-based logic with future AI integration.
 
 ---
 
 ## 🚀 Current Focus
 
-- Building **Herta**, my personal assistant project.
+- Building my personal assistant project.
 - Improving my software architecture skills.
 - Expanding my knowledge of Git & GitHub.
 - Learning how to build production-ready applications.
@@ -46,21 +46,6 @@ Currently, I'm building **Herta**, a modular personal assistant written in Pytho
 
 ---
 
-## 📌 Featured Project
-
-### Herta
-
-Herta is a modular personal assistant developed in Python.
-
-The project is designed around clean architecture and scalability rather than quick development.
-
-Current goals include:
-
-- Automatic application detection
-- Natural language understanding
-- File and folder management
-- Hybrid AI integration
-- Modular architecture
 
 ---
 
